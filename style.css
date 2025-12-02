@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+}
+
+/* Top Bar */
+.topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #0a3d62;
+    color: #fff;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+.school-name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu-btn {
+    background: #fff;
+    border: none;
+    font-size: 24px;
+    padding: 5px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* 3D Sidebar */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100vh;
+    background: #1e272e;
+    color: #fff;
+    padding: 20px;
+    transition: transform 0.6s ease, left 0.6s ease;
+    transform-origin: left;
+    transform: rotateY(80deg);
+    box-shadow: 5px 0 15px rgba(0,0,0,0.5);
+}
+
+.sidebar.open {
+    left: 0;
+    transform: rotateY(0deg);
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: #dcdde1;
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+}
+
+.sidebar ul li a:hover {
+    color: #34ace0;
+}
+
+/* Sections */
+.section {
+    padding: 100px 20px;
+}
+
+.section h2 {
+    color: #0a3d62;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    gap: 15px;
+}
+
+.photo {
+    width: 150px;
+    height: 120px;
+    background: linear-gradient(45deg, #34ace0, #706fd3);
+    border-radius: 10px;
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
